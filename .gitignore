@@ -1,0 +1,22 @@
+# 系统文件
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Office临时文件
+~$*.docx
+~$*.xlsx
+~$*.pptx
+*.tmp
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Obsidian
+.obsidian/workspace*.json
+.obsidian/cache
+
+# Node
+node_modules/
